@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <h3 id="n1"></h3> 
+  <h3 id="n2"></h3> 
+  <h3 id="add"></h3>
+  <h3 id="sub"></h3>
+  <h3 id="mul"></h3>
+  <h3 id="div"></h3>
+
+  <script>
+
+let a = parseInt(prompt("enter first number"));
+let b = parseInt(prompt("enter second number"));
+
+document.getElementById("n1").innerText = "first number :"+a;
+document.getElementById("n2").innerText = "second number :"+b;
+
+document.getElementById("add").innerText = "addition ="+(a+b);
+document.getElementById("sub").innerText = "substraction ="+(a-b);
+document.getElementById("mul").innerText = "multiplication ="+(a*b);
+document.getElementById("div").innerText = "division ="+(a/b);
+
+
+
+  </script>
+</body>
+</html>
